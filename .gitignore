@@ -1,6 +1,5 @@
 # Folders
 .venv/
-node_modules/
 __pycache__/
 downloads/
 
