@@ -1,0 +1,12 @@
+# Folders
+.venv/
+node_modules/
+__pycache__/
+downloads/
+
+# env
+.env
+
+# file
+llm.py
+scraper.py
